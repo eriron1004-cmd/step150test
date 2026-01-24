@@ -1,21 +1,5 @@
-print("hello world")
+# 1. 「odd-even.py」ファイルを作成してください。
+# 2. odd-even.py の中で以下を行ってください。
+#    1. numbers という名前で数値型 ０~１０ の要素を持つリストを作成してください。
+#    2. リスト内の数字を１つずつ、奇数か偶数かを判定し、数字と結果を「(数字)は(奇数 or 偶数)です」となるように一行ずつ出力してください。ただし、要素が０の場合は「０は偶数ですが自然数ではありません」と出力してください。
 
-def greet():
-    print("こんにちは")
-
-greet()
-
-def print_name(name):
-    print(f"私の名前は{name}です")
-
-print_name("えり@62期")
-
-def get_greet():
-    return print("おはようございます")
-
-get_greet()
-
-def add(a, b):
-    return print(a+b)
-
-add(1, 2)
