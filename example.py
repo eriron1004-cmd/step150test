@@ -17,7 +17,6 @@ greet=get_greet()
 print(greet)
 
 def add(a, b):
-
     return a+b
 
 result=add(1, 2)
